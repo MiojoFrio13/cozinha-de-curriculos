@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Cozinha de currículos</title>
+<meta name="claude:search" content="Montador de currículos em português com nove receitas (estágio, primeiro emprego, tecnologia, acadêmico, inglês e outras). A pessoa escolhe a receita, preenche blocos, cola a vaga para comparar termos, recebe avisos de enchimento e baixa em PDF, DOCX ou texto. Traz tutorial com exercícios e as fontes da pesquisa. Visual minimalista claro, com potes de vidro em camadas coloridas; cada cor é um bloco do currículo. Também: gerador de CV, curriculum vitae, resume builder.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 126'%3E%3Crect x='14' y='12' width='72' height='16' rx='4' fill='%236fae92'/%3E%3Crect x='11' y='34' width='78' height='82' rx='12' fill='%23ffe08a'/%3E%3Cpath d='M11 62h78v28H11z' fill='%23a9d3f5'/%3E%3Cpath d='M11 90h78v14a12 12 0 0 1-12 12H23a12 12 0 0 1-12-12z' fill='%23ffb899'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#2c3d37;--mut:#5b6b65;--fio:#e3ebe6;--borda:#84968e;--faixa:#f6faf8;--tom:#b23f2e;--verde:#2f6d57;--tema:#eaf5ef;--menta:#d6f0e2;--manteiga:#fff6d8;--rosa:#fde0e3;--pessego:#ffeadf;--ceu:#e4f1fc;--t:Figtree,"Segoe UI",sans-serif;--d:"Young Serif",Georgia,serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--t);overflow-x:clip}
+h1,h2,h3,h4{font-weight:600;line-height:1.18;margin:0;text-wrap:balance;letter-spacing:-.01em}h1,h2{font-family:var(--d);font-weight:400;letter-spacing:0}h2{font-size:28px}h3{font-size:19px}p{margin:0 0 12px;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.w{max-width:1200px;margin:auto;padding-inline:20px}
+button,.bt,summary.bt{font:500 15px/1.2 var(--t);min-height:44px;padding:9px 16px;border-radius:22px;border:1px solid var(--fio);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover,.bt:hover{background:var(--faixa);border-color:var(--borda)}button:disabled{opacity:.45;cursor:default}.pri,.pri:hover{background:var(--verde);border-color:var(--verde);color:#fff}.pri:hover{background:#265a47}
+:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+input,textarea,select{font:16px/1.45 var(--t);width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--borda);border-radius:10px;background:var(--bg);color:var(--ink)}textarea{resize:vertical;display:block}
+label{display:block;font-weight:500;font-size:14px}label>input,label>textarea,label>select{font-weight:400;margin-top:5px}
+.sm{font-size:14px;color:var(--mut)}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.topo{background:var(--bg);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--fio)}
+.topo .w{display:flex;gap:0 6px;align-items:center;flex-wrap:wrap}
+.topo b{font-weight:600;font-size:17px;margin-right:auto;padding-block:8px}
+.topo nav{display:flex;overflow-x:auto;margin-inline:-12px}
+.topo a{color:var(--mut);text-decoration:none;font-weight:500;font-size:15px;padding:14px 12px;flex:none}
+.topo a[aria-current]{color:var(--verde);box-shadow:inset 0 -2px var(--verde)}
+</style>
+<header class="topo"><div class="w"><b>Cozinha de currículos</b><nav aria-label="Seções"><a href="#cozinha">Montar</a><a href="#receitas">Receitas</a><a href="#tecnicas">Aprender</a><a href="#fontes">Pesquisa</a></nav></div></header>
+<noscript><p class="w">Esta página precisa de JavaScript para montar o currículo.</p></noscript>
+<main>
+<section id="v-cozinha">
+<style>
+.hero{background:var(--tema)}.hero .w{padding-top:34px}.hero h1{font-size:clamp(30px,4.2vw,44px)}.hero p{font-size:17px;margin:8px 0 14px}
+.fila{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;position:relative}
+.com,.com:hover{border:0;border-radius:12px 12px 0 0;background:none;padding:10px 4px 0;display:flex;flex-direction:column-reverse;align-items:center;justify-content:flex-start;gap:10px;font-size:14px;line-height:1.2}
+.com span{display:grid;place-items:center;min-height:36px;padding:0 6px}.com[aria-pressed=true] span{font-weight:600;color:var(--verde)}
+.com:focus-visible{outline-offset:-2px}
+.pote{display:block;width:88px;overflow:visible}.pote .tampa{transform-box:fill-box;transform-origin:0 100%;transition:transform .28s cubic-bezier(.3,1.4,.5,1)}.com:hover .tampa{transform:translateY(-3px)}.com[aria-pressed=true] .tampa{transform:translate(-3px,-7px) rotate(-13deg)}
+.prat{height:12px;background:#f3d9b8;border-bottom:4px solid #e2bf95}
+.fila .com{flex-direction:column;justify-content:flex-end;gap:14px}
+.pedido .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 32px;align-items:center;padding-block:20px}.pedido p{margin:0}.pedido .ac{display:flex;gap:8px;flex-wrap:wrap}
+.cam{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:8px 0 0;padding:0;font-size:14px;color:var(--mut)}.cam li{display:flex;align-items:center;gap:7px}
+.cor{flex:none;width:13px;height:13px;border-radius:4px;background:var(--c)}
+@media(max-width:1000px){.fila{display:flex;overflow-x:auto;margin-inline:-20px;padding-inline:14px;scroll-padding-inline:14px;scroll-snap-type:x proximity}.com{flex:none;width:112px;scroll-snap-align:start}}
+@media(max-width:760px){.pedido .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="hero"><div class="w"><h1>Monte um currículo sem encher linguiça</h1><p>Cada pote é uma receita. As camadas mostram os blocos do currículo, na ordem.</p>
+<div class="fila" id="fila" role="group" aria-label="Receitas de currículo"></div></div><div class="prat"></div></div>
+<div class="pedido"><div class="w" id="pedido"></div></div>
+<style>
+.barra{display:flex;gap:8px;flex-wrap:wrap;align-items:end;padding-block:18px;border-top:1px solid var(--fio)}.barra label{flex:1 1 200px;max-width:360px}
+.menu{position:relative}.menu summary{list-style:none;display:flex;align-items:center}.menu summary::-webkit-details-marker{display:none}.menu[open] summary{background:var(--faixa)}
+.menu div{position:absolute;z-index:10;top:50px;right:0;display:grid;background:var(--bg);border:1px solid var(--fio);border-radius:14px;padding:6px;width:180px;box-shadow:0 10px 30px #2e2a3b22}.menu button{border:0;border-radius:10px;text-align:left}
+.bancada{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;padding-bottom:64px;align-items:start}
+.abas{display:flex;gap:22px;border-bottom:1px solid var(--fio);margin-bottom:20px;overflow-x:auto}.abas button,.abas button:hover{border:0;border-radius:0;flex:none;padding-inline:0;background:none;color:var(--mut)}.abas button:hover{color:var(--ink)}.abas button[aria-pressed=true]{color:var(--verde);box-shadow:inset 0 -2px var(--verde)}.abas button:focus-visible{outline-offset:-3px}
+.abas i{font-style:normal;background:#ffd9c9;color:#7a2e1b;border-radius:10px;padding:2px 8px;font-size:13px;margin-left:6px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bl{border-top:1px solid var(--fio)}.bl:last-of-type{border-bottom:1px solid var(--fio)}
+.bl>summary{display:flex;align-items:center;gap:8px;min-height:54px;cursor:pointer;list-style:none;font-weight:600}.bl>summary::-webkit-details-marker{display:none}
+.bl>summary .cor{width:8px;height:26px;margin-right:4px}.bl>summary small{margin-left:auto;font-weight:400;font-size:14px;color:var(--mut)}.bl>summary::after{content:"";width:8px;height:8px;border:solid var(--mut);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-4px 5px 0 6px}.bl[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+.corpo{padding-bottom:20px}.corpo>*+*{margin-top:14px}.it{background:var(--faixa);padding:16px;border-radius:14px}.it>*+*{margin-top:12px}
+.mini{display:flex;gap:6px;flex-wrap:wrap}.mini button{font-size:14px;padding:6px 14px}.del{color:var(--tom)}
+.desp{margin-top:28px}.desp div{display:grid;margin-top:8px}.desp button{border:0;border-top:1px solid var(--fio);border-radius:0;text-align:left;padding:12px 4px}.desp button span{display:block;font-weight:400;font-size:14px;line-height:1.4;color:var(--mut);margin-top:2px}
+.folha{position:sticky;top:62px;max-height:calc(100vh - 74px);overflow-y:auto}.folha .cab{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;padding:2px}.folha .cab select{width:auto;border-color:var(--fio);border-radius:22px;font-size:15px}
+#pags{background:var(--tema);padding:clamp(12px,3vw,28px);display:grid;gap:16px;border-radius:18px;transition:background .25s}#pags svg{display:block;width:100%;background:#fff;border-radius:3px}
+.av{padding:16px 0;border-top:1px solid var(--fio)}.av b{font-weight:600}.av p{margin:3px 0 8px}.av.c b{color:var(--tom)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 22px}.chips span{padding:5px 13px;border-radius:16px;background:var(--tema);font-weight:500;font-size:15px}
+.falta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--fio)}.falta b{font-weight:500}
+.so-peq{display:none}
+@media(max-width:940px){.bancada{grid-template-columns:minmax(0,1fr)}.so-peq{display:block}.folha{position:static;max-height:none}.bancada[data-aba=folha] .lado>:not(.abas){display:none}.bancada[data-aba=folha]{gap:0}.bancada:not([data-aba=folha]) .folha{display:none}}
+@media(max-width:480px){.g2{grid-template-columns:minmax(0,1fr)}#pags{margin-inline:-8px}}
+#aviso{position:fixed;z-index:50;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 20px;min-height:52px;border-radius:26px;display:flex;gap:14px;align-items:center;max-width:calc(100vw - 24px);width:max-content}#aviso button,#aviso button:hover{background:none;color:inherit;border-color:currentColor}
+</style>
+<div class="w">
+<div class="barra"><label>Currículo aberto<select id="qual"></select></label><button id="novo">Novo em branco</button><details class="menu" id="menu"><summary class="bt">Mais opções</summary><div><button id="dup">Duplicar</button><button id="ren">Renomear</button><button id="apg" class="del">Excluir</button></div></details></div>
+<form id="fren" class="barra" hidden><label>Novo nome<input id="nren" autocomplete="off"></label><button class="pri">Salvar nome</button></form>
+<div class="bancada" id="bancada" data-aba="preencher">
+<div class="lado"><div class="abas" role="group" aria-label="Painéis"><button data-aba="preencher">Preencher</button><button data-aba="vaga">Vaga</button><button data-aba="prova">Prova<i id="nprova">0</i></button><button data-aba="folha" class="so-peq">Folha</button></div>
+<div id="p-preencher"></div>
+<div id="p-vaga" hidden><h3>Compare com a vaga</h3><p>Cole o anúncio inteiro. A comparação procura termos repetidos e ferramentas conhecidas. Ela não prevê a nota de nenhuma plataforma.</p><label>Texto da vaga<textarea id="vaga" rows="8" placeholder="Responsabilidades, requisitos, diferenciais…"></textarea></label><div id="cmp" style="margin-top:18px"></div></div>
+<div id="p-prova" hidden></div></div>
+<div class="folha"><div class="cab"><button class="pri" id="bpdf">Baixar PDF</button><button id="bdoc">Baixar DOCX</button><button id="btxt">Copiar texto</button><select id="estilo" aria-label="Estilo da folha"><option value="classico">Clássico</option><option value="azul">Com cor</option><option value="serifa">Com serifa</option><option value="compacto">Compacto</option></select><span class="sm" id="npag"></span></div><div id="pags"></div>
+<p class="sm" style="margin-top:12px">As marcas coloridas ao lado do texto não saem no arquivo. Seus dados ficam só neste navegador. Guarde uma cópia se for trocar de aparelho.</p><div class="mini"><button id="bexp">Baixar cópia de segurança</button><button id="bimp">Restaurar cópia</button><input type="file" id="fimp" accept=".json" hidden></div></div>
+</div></div>
+</section>
+
+<section id="v-receitas" hidden>
+<style>
+.cap{background:var(--tema)}.cap .w{padding-block:44px}.cap h1{font-size:clamp(29px,4vw,40px);letter-spacing:-.005em}.cap p{font-size:17px;margin:10px 0 0}
+.idx{display:flex;gap:4px 20px;flex-wrap:wrap;padding-block:20px}.idx a{font-weight:500;font-size:15px;padding:10px 0;color:var(--mut);text-decoration:none}.idx a:hover{color:var(--ink);text-decoration:underline}
+.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px 40px;margin-bottom:44px;scroll-margin-top:76px}.rec>div:first-child{display:grid;grid-template-columns:104px minmax(0,1fr);gap:22px;align-items:start}.rec .pote{width:104px}.rec+.rec{border-top:1px solid var(--fio);padding-top:40px}.rec>div:last-child{padding-block:8px}.rec h2{font-size:25px}
+.ord{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;padding:0;margin:6px 0 18px;counter-reset:o}.ord li{counter-increment:o;color:var(--mut)}.ord li{display:flex;align-items:center;gap:7px}.ord li::before{content:counter(o) "."}.ord li:nth-child(-n+2){color:var(--ink);font-weight:600}
+.rec h4{font-size:15px;margin-bottom:3px}@media(max-width:760px){.rec{grid-template-columns:minmax(0,1fr)}.rec>div:first-child{grid-template-columns:80px minmax(0,1fr)}.rec .pote{width:80px}}
+</style>
+<div class="cap" style="background:var(--manteiga)"><div class="w"><h1>Nove receitas, uma base só</h1><p>O que muda entre elas é a ordem, o tamanho e o tipo de prova. Os dois primeiros blocos de cada uma estão em destaque.</p></div></div>
+<div class="w"><nav class="idx" id="idx" aria-label="Índice de receitas"></nav><div id="recs"></div></div>
+</section>
+
+<section id="v-tecnicas" hidden>
+<style>
+.passo .w{padding-block:52px}.passo+.passo .w{border-top:1px solid var(--fio)}.passo h2{margin-bottom:16px}.passo h3{margin:28px 0 8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px;align-items:start}
+.ex{background:var(--manteiga);padding:28px;border-radius:18px}.ex blockquote{font-weight:600;font-size:clamp(20px,2.6vw,25px);line-height:1.3;margin:14px 0 20px;min-height:3.9em}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:12px;align-items:center;margin:10px 0;font-size:15px}.bar i{display:block;height:20px;border-radius:0 5px 5px 0;background:#9edcc0}.bar b{font-weight:600;font-size:18px}.bar.r i{background:#ffb899}
+.ad{list-style:none;padding:0;margin:18px 0 0}.ad li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 56px;padding:15px 0;border-top:1px solid var(--fio)}.ad del{color:var(--mut);text-decoration-thickness:1px}.ad b{font-weight:500}
+.passo ul:not(.ad),.passo ol{padding-left:20px;margin:0 0 12px}.passo li{margin-bottom:6px}
+.fac{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1.4fr) minmax(0,1fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--fio)}.fac p{margin:0}.passo .fac h3{margin:0;font-size:17px}
+.sl{display:inline-block;font:500 13px/1.3 var(--t);padding:3px 10px;border-radius:12px;background:var(--menta);color:var(--ink);vertical-align:middle;white-space:nowrap}.sl.cz{background:var(--manteiga);box-shadow:inset 0 0 0 1px #ecdca4}.sl.dv{background:var(--pessego)}
+@media(max-width:760px){.fac{grid-template-columns:minmax(0,1fr)}}
+.out{font-size:18px;font-weight:500;background:var(--tema);padding:18px;border-radius:14px;margin:18px 0}
+@media(max-width:760px){.duo,.ad li{grid-template-columns:minmax(0,1fr)}.passo .w{padding-block:36px}}
+</style>
+<div class="cap" style="background:var(--pessego)"><div class="w"><h1>Conteúdo que fica passa em três perguntas</h1><p>A vaga pede? Tem prova? Você sustenta numa conversa? Se faltar uma resposta, reescreva ou corte. <span class="sl cz">critério da Cozinha</span></p><p style="font-size:15px"><span class="sl">com fonte</span> vem de uma página da aba Pesquisa. <span class="sl cz">critério da Cozinha</span> é um julgamento deste site: use como sugestão.</p></div></div>
+<div class="passo"><div class="w duo"><div><h2>Comece pelo exercício</h2><p>Leia a frase e decida antes de ver a resposta. São treze frases, do tipo que aparece em currículo de verdade.</p><p>Tente explicar a escolha em voz alta com suas palavras. É o mesmo raciocínio que você vai usar no seu texto.</p><p><span class="sl cz">critério da Cozinha</span></p></div><div class="ex" id="ex" aria-live="polite"></div></div></div>
+<div class="passo"><div class="w"><h2>O que as universidades brasileiras recomendam <span class="sl">com fonte</span></h2><p>Juntei páginas da USP, PUC-Rio, PUC-SP, PUCRS, PUCPR, UFPR e UFSC. Onde elas divergem, está marcado.</p><div id="facs"></div></div></div>
+<div class="passo"><div class="w"><h2>Leia a vaga antes de escrever <span class="sl">com fonte</span></h2><div class="duo"><div><p>Separe o anúncio em dois montes. O primeiro são as <strong>eliminatórias</strong>: CNH, disponibilidade, curso, nível de idioma. Na Gupy, uma pergunta eliminatória pode excluir a candidatura sozinha.</p><p>O segundo é o <strong>ranqueamento</strong>: experiências e ferramentas ligadas ao trabalho. A IA da Gupy ordena por afinidade, e a empresa diz que todos continuam visíveis.</p><p>Use os mesmos termos da vaga quando forem verdade. Se ela diz “Power BI”, escreva “Power BI”, não “ferramentas de BI”.</p></div><div><h3 style="margin-top:0">O que as empresas mais querem no geral</h3><div id="wef"></div><p class="sm">Parcela aproximada de empresas que considera a competência essencial. Fórum Econômico Mundial, 2025. A pergunta era sobre a equipe, não sobre currículos.</p><p>Repare que nenhuma se prova com adjetivo. “Pensamento analítico” aparece quando você conta que análise fez e o que mudou depois.</p></div></div></div></div>
+<div class="passo"><div class="w"><h2>Cozinhe a frase: ação, objeto, resultado <span class="sl cz">critério da Cozinha</span></h2><p>Cada tópico precisa caber em uma ou duas linhas. Verbos de ação e resultados vêm das fontes; os quatro campos seguem a fórmula conhecida como XYZ: fiz X, medido por Y, por meio de Z. Monte uma frase e mande para o currículo aberto.</p><div class="duo"><form id="frase"><div class="g2"><label>Ação<select id="f-v"></select></label><label>O quê<input id="f-o" value="uma planilha de controle de estoque"></label><label>Como ou com quê<input id="f-c" value="em Excel"></label><label>Resultado ou escala<input id="f-r" value="reduzindo a conferência de 2 horas para 30 minutos"></label></div><div class="out" id="f-out"></div><label>Enviar para<select id="f-d"></select></label><p style="margin-top:12px"><button class="pri">Adicionar ao currículo</button></p></form>
+<div><h3 style="margin-top:0">Não tem número?</h3><p>Não invente. Troque por uma destas provas:</p><ul><li><strong>Escala:</strong> quantas pessoas, turmas, lojas ou meses.</li><li><strong>Antes e depois:</strong> o que era manual e deixou de ser.</li><li><strong>Uso real:</strong> quem usa o que você fez, e com que frequência.</li><li><strong>Reconhecimento:</strong> convite para continuar, prêmio, promoção.</li></ul><p>Volume sozinho vale pouco. “Respondi 50 e-mails por dia” mostra esforço, não efeito.</p><h3>E o método STAR?</h3><p>Situação, tarefa, ação e resultado. Use para treinar a entrevista: escolha um tópico e conte a história inteira. Na folha, fica só a ação com o resultado.</p></div></div></div></div>
+<div class="passo"><div class="w"><h2>Corte a linguiça <span class="sl cz">critério da Cozinha</span></h2><p>Encher linguiça é ocupar linha sem dar informação nova. À esquerda, o enchimento. À direita, o que colocar no lugar, com exemplos fictícios.</p><ul class="ad" id="ad"></ul></div></div>
+<div class="passo"><div class="w"><h2>Três currículos reais, lidos de perto <span class="sl cz">critério da Cozinha</span></h2><p>São currículos de verdade, separados pelo dono do site. Tirei nomes e detalhes que as identificam. Antes de ler a coluna do meio, tente adivinhar o que você mudaria.</p><div id="casos"></div></div></div>
+<div class="passo"><div class="w"><h2>Acerte a dose</h2><div class="duo"><div><h3 style="margin-top:0">Uma ou duas páginas? <span class="sl">com fonte</span></h3><p>Uma para estudante, recém-formado e até cinco cargos em dez anos. Duas para trajetória mais longa ou cargo de gestão. PUC-Rio e UFPR chegam a aceitar três; a Robert Half, só se pedirem.</p><p>Um teste com 482 profissionais preferiu duas páginas, mas quem fez vende currículos. Ele não serve de desculpa para esticar um currículo curto.</p><h3>Quando sobrar conteúdo, corte nesta ordem <span class="sl cz">critério da Cozinha</span></h3><ol><li>Hobbies e cursos sem ligação com a vaga.</li><li>Autoelogios e o resumo genérico.</li><li>Tópicos repetidos do mesmo cargo.</li><li>Empregos antigos que não ajudam nesta vaga.</li></ol></div><div><h3 style="margin-top:0">Erro de escrita custa caro <span class="sl">com fonte</span></h3><div id="erros"></div><p class="sm">Queda na chance de entrevista, em pontos percentuais. Experimento com 445 recrutadores na Bélgica, com candidatos hipotéticos (PLOS ONE, 2023).</p><p>No Brasil, 37,9% de 8.208 candidatos a estágio foram reprovados num ditado de 30 palavras do Nube, com dados de 2015.</p><h3>Deixe fora <span class="sl">com fonte</span></h3><p>CPF, RG, estado civil, foto, motivo de saída, idade e salário, a não ser que a vaga peça. A Lei 9.029/95 proíbe discriminar no acesso ao emprego por idade, estado civil, cor, deficiência e outros motivos.</p><p>A foto também abre espaço para preconceito. Numa seleção simulada, em estudo da UFBA e do IFBA com 74 pessoas, candidatos de pele mais clara foram preferidos para vendedor.</p><h3>Conheça seus direitos <span class="sl">com fonte</span></h3><p>A empresa não pode exigir mais de seis meses de experiência na mesma atividade. Anúncio não pode citar sexo, idade ou cor, salvo se a atividade exigir. E você pode pedir revisão de uma decisão tomada só por sistema automático. Isto é informação geral, não orientação jurídica.</p></div></div></div></div>
+<div class="passo"><div class="w"><h2>Prove e sirva</h2><div class="duo"><div><h3 style="margin-top:0">Robô rejeita 75% dos currículos? <span class="sl">com fonte</span></h3><p>Não achei estudo que sustente esse número. A origem mais citada é material de venda de 2012. O risco real é outro: o sistema ler seu arquivo errado e preencher campos trocados.</p><p>O Greenhouse lista o que atrapalha: colunas, tabelas, imagens, letras espaçadas e contato no cabeçalho ou rodapé. As folhas daqui evitam tudo isso.</p></div><div><h3 style="margin-top:0">PDF ou DOCX? <span class="sl">com fonte</span></h3><p>As próprias fontes discordam. Um guia da Gupy pede PDF simples; um artigo dela, de dezembro de 2025, recomenda DOCX. Siga o que a vaga pedir. Na Gupy, prefira DOCX e revise todos os campos: a empresa lê o cadastro, não o arquivo.</p><h3>Usou IA para escrever? <span class="sl">com fonte</span></h3><p>Numa pesquisa com 600 gestores dos EUA, 19,6% rejeitariam um currículo gerado por IA, e 52% aceitam ajuda na revisão. Use para revisar e devolva sua voz ao texto. Nunca esconda texto branco no arquivo.</p></div></div>
+<h3>Chegue cedo na vaga</h3><p>Um candidato do r/curriculos contou que filtrava as vagas das últimas 24 horas, ordenava pelas mais recentes e repetia a busca de manhã e no fim do dia. É um relato só, mas a rotina custa pouco. Deixe um currículo-base pronto e ajuste resumo, habilidades e tópicos para cada vaga.</p><h3>Antes de enviar <span class="sl cz">critério da Cozinha</span></h3><ul><li>Compare o resumo com o resto: anos de experiência, nome do curso e cargos precisam bater.</li><li>Leia em voz alta e peça para outra pessoa revisar.</li><li>Escolha qualquer linha e fale dois minutos sobre ela. Travou? Corte ou corrija.</li><li>Confira telefone, e-mail e datas.</li><li>Nomeie o arquivo com seu nome e o cargo.</li></ul><p><a class="bt" style="display:inline-block;text-decoration:none" href="#cozinha">Voltar para a bancada</a></p></div></div>
+</section>
+
+<section id="v-fontes" hidden>
+<style>
+.gr{margin:44px 0 6px}.gr:first-child{margin-top:8px}.gr .sm{font-family:var(--t);margin-left:8px}
+.fo{display:grid;grid-template-columns:6em minmax(0,1.5fr) minmax(0,1fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--fio)}.fo p{margin:0}.fo b{justify-self:start;align-self:start;font-weight:500;font-size:14px;padding:3px 12px;border-radius:14px;background:var(--manteiga)}.fo .f3{background:var(--menta)}.fo .f1{background:var(--rosa)}@media(max-width:760px){.fo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="cap" style="background:var(--ceu)"><div class="w"><h1>De onde vem cada regra</h1><p>Pesquisa feita em 22 de dezembro de 2026. As universidades e a lei brasileira vêm primeiro. Cada fonte traz seu limite e, quando possível, um trecho para você achar com Ctrl+F. A nota de força é deste site.</p></div></div>
+<div class="w" style="padding-block:26px 60px"><div id="fos"></div>
+<h2 style="margin:40px 0 12px">O que ficou de fora</h2><p><strong>Quase todo o Reddit.</strong> A ferramenta de pesquisa não abre o site. Entraram dois relatos e três currículos, copiados à mão e sem os comentários. Eles não representam o fórum.</p><p><strong>Algumas universidades.</strong> Procurei USP, Unicamp, UFMG, FGV, Insper e outras. O Escritório de Carreiras da USP oferece atendimento, mas a página não traz um guia escrito. Da Unicamp e do Insper, não achei orientação aberta sobre currículo.</p><p><strong>Leitura completa.</strong> Muitas páginas foram lidas por resumo automático. Confira a original antes de citar num trabalho.</p><p><strong>Percentuais da NACE por habilidade.</strong> Estão numa imagem que não consegui ler com segurança, então usei só o que o texto afirma.</p><p><strong>Inglês e Excel no Brasil.</strong> Só achei números para vagas de contador. Falta um levantamento geral.</p><p><strong>Receitas de tecnologia, atendimento e mudança de área.</strong> São adaptações das regras gerais, sem estudo próprio para cada uma.</p></div>
+</section>
+</main>
+<div id="aviso" role="status" hidden><span></span><button hidden>Desfazer</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body></html>
